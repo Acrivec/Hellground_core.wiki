@@ -1,0 +1,25 @@
+# Categories
+
+The following categories contain pages or media. Unused categories are not shown here. Also see wanted categories.
+
+- Characters database‏‎ (52 members)
+- Configuration‏‎ (6 members)
+- DBC files‏‎ (26 members)
+- Database tables‏‎ (162 members)
+- Databases‏‎ (3 members)
+- EventAI‏‎ (4 members)
+- Fixing tutorials‏‎ (9 members)
+- Fixing tutorials (easy)‏‎ (4 members)
+- Fixing tutorials (medium)‏‎ (1 member)
+- Fixing tutorials (trivial)‏‎ (1 member)
+- HOWTOs‏‎ (5 members)
+- HellGroundCore Installation and Configuration‏‎ (3 members)
+- Installation‏‎ (6 members)
+- Obsolete tables‏‎ (7 members)
+- Older guides‏‎ (3 members)
+- Outdated content‏‎ (2 members)
+- Realm database‏‎ (8 members)
+- Reference information‏‎ (3 members)
+- Reloadable tables‏‎ (33 members)
+- Tables to check‏‎ (2 members)
+- World database‏‎ (101 members)

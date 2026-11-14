@@ -1,0 +1,49 @@
+# spell_target_position
+
+## Contents
+
+- [id](#id)
+- [target_map](#target_map)
+- [target_position_x](#target_position_x)
+- [target_position_y](#target_position_y)
+- [target_position_z](#target_position_z)
+- [target_orientation](#target_orientation)
+
+[← Back to World database](Category_World_database "Category:World database")
+
+This table holds coordinate information on where the player should be teleported to when a spell with effect SPELL_EFFECT_TELEPORT_UNITS.
+
+| Field                                     | Type                  | Null | Key | Default | Extra |
+|-------------------------------------------|-----------------------|------|-----|---------|-------|
+| [id](#id)                                 | mediumint(8) unsigned | PRI  | NO  | 0       |       |
+| [target_map](#target_map)                 | smallint(5) unsigned  |      | NO  | 0       |       |
+| [target_position_x](#target_position_x)   | float                 |      | NO  | 0       |       |
+| [target_position_y](#target_position_y)   | float                 |      | NO  | 0       |       |
+| [target_position_z](#target_position_z)   | float                 |      | NO  | 0       |       |
+| [target_orientation](#target_orientation) | float                 |      | NO  | 0       |       |
+
+\`spell_target_position\` table rev. 7933
+
+#### <span id="id">id</span>
+
+The spell ID. See [Spell.dbc](Spell "Spell.dbc")
+
+#### <span id="target_map">target_map</span>
+
+Map where the player should be teleported to. (See [Map.dbc](Map "Map.dbc"))
+
+#### <span id="target_position_x">target_position_x</span>
+
+X coordinate for the target destination of the spell.
+
+#### <span id="target_position_y">target_position_y</span>
+
+Y coordinate for the target destination of the spell.
+
+#### <span id="target_position_z">target_position_z</span>
+
+Z coordinate for the target destination of the spell.
+
+#### <span id="target_orientation">target_orientation</span>
+
+Orientation the player will get when appearing at this location.

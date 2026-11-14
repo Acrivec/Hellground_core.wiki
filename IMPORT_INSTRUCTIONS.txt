@@ -1,0 +1,22 @@
+HellGroundCore GitHub Wiki import
+================================
+
+Source: HellgroundWiki_2016_04_17.zip (HTTrack mirror of MediaWiki 1.21.4)
+
+Contents:
+- 266 Markdown pages, including the Home page
+- 12 original image assets copied to images/
+- GitHub Wiki sidebar in _Sidebar.md
+- Internal links rewritten to local GitHub Wiki page links wherever the target exists in the archive
+
+Import:
+1. Create the GitHub repository Wiki by creating its first page.
+2. Clone the Wiki repository: git clone https://github.com/OWNER/REPOSITORY.wiki.git
+3. Extract this ZIP into the cloned repository directory.
+4. Review with git status, then run: git add .; git commit -m "Import HellGroundCore wiki"; git push
+
+Notes:
+- This is a static conversion of the April 2016 HTML mirror, not a live MediaWiki export.
+- MediaWiki templates/extensions and original site styling are not portable; the rendered article text, tables, code, links and available images were retained where possible.
+- 117 distinct internal targets were not present in the archive and were converted to plain text rather than left as broken links.
+- The archive contained 806 HTML files, but many were generated MediaWiki special-result caches. Those were excluded; only 266 root article/file pages were imported.
